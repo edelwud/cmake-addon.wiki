@@ -29,9 +29,9 @@ CMake Addon folder structure follows [Directory Layout and Source Conventions](h
 ├── libs                           # contain all project modules
 |   ├── <library-name>             # library that application uses
 |   |   ├── include                # library definitions
-|   |   └── <library-name>     # definition namespace
-|   |       ├── header.h(pp)
-|   |       └── ...
+|   |   |   └── <library-name>     # definition namespace
+|   |   |       ├── header.h(pp)
+|   |   |       └── ...
 |   |   ├── src                    # source code 
 |   |   |   ├── source.c(pp)
 |   |   |   └── ...
